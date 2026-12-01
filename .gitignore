@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+/dati/
+nas/dati/
+nas/tailscale/
+nas/.env
+rete.json
+profilo-browser/
+.DS_Store
+*.zip

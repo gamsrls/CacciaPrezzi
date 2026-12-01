@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#05060f">
+<meta name="cp-token" content="__TOKEN__">
+<meta name="cp-versione" content="__VERSIONE__">
+<meta name="cp-accesso" content="__ACCESSO__">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CacciaPrezzi">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icona-180.png">
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/splash/iphone-16-pro-max.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/splash/iphone-16-pro.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/splash/iphone-15-pro-max.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/splash/iphone-15.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/splash/iphone-14-plus.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/splash/iphone-14.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/splash/iphone-x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/splash/iphone-11.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/splash/iphone-se.png">
+<title>CacciaPrezzi · Cosmo</title>
+<link rel="stylesheet" href="/cosmo.css">
+<script src="/cosmo.js" defer></script>
+<script src="/schermate.js" defer></script>
+<script src="/iphone.js" defer></script>
+</head>
+<body>
+<canvas id="cielo" aria-hidden="true"></canvas>
+
+<!-- ============ accesso (telefono / altri computer) -->
+<section id="accesso" class="accesso" hidden aria-labelledby="acc-titolo">
+  <div class="vetro accesso-box">
+    <div class="sole-mini" aria-hidden="true"></div>
+    <h1 id="acc-titolo">CacciaPrezzi · Cosmo</h1>
+    <p>Scrivi il codice di accesso del tuo nucleo.</p>
+    <form id="form-accesso"><input id="codice" type="password" autocomplete="current-password" aria-label="Codice di accesso" required minlength="6">
+      <button class="btn lancio" type="submit">Attracca</button></form>
+    <p class="errore" id="acc-errore" role="alert"></p>
+  </div>
+</section>
+
+<!-- ============ barra e menu: sopra a tutte le schermate -->
+<div id="cromo" hidden>
+  <header class="hud-alto">
+    <a class="marchio" href="#/" aria-label="CacciaPrezzi: torna all'universo"><img class="logo" src="/favicon.svg" alt="" width="34" height="34"><div><b>CacciaPrezzi</b><span>Cosmo · <span id="versione"></span></span></div></a>
+    <div class="hud-numeri" id="hud-numeri" aria-live="polite"></div>
+    <div class="hud-comandi">
+      <button class="btn vetro" id="apri-menu" aria-haspopup="true" aria-expanded="false" aria-controls="dock" title="Tutte le schermate">☰ <span>Menu</span></button>
+    </div>
+  </header>
+  <!-- ============ menu delle schermate (dock) -->
+  <nav class="dock vetro" id="dock" aria-label="Schermate">
+    <a href="#/" data-v="universo"><i>🌌</i><span>Universo</span></a>
+    <a href="#/vetrina" data-v="vetrina"><i>🛍</i><span>Vetrina</span></a>
+    <a href="#/ricerche" data-v="ricerche"><i>🪐</i><span>Ricerche</span></a>
+    <a href="#/statistiche" data-v="statistiche"><i>📊</i><span>Statistiche</span></a>
+    <a href="#/medagliere" data-v="medagliere"><i>✦</i><span>Medagliere</span></a>
+    <a href="#/siti" data-v="siti"><i>🛰</i><span>Siti</span></a>
+    <a href="#/verifiche" data-v="verifiche"><i>🛡</i><span>Verifiche</span><b class="conta" id="conta-verifiche" hidden></b></a>
+    <a href="#/archivio" data-v="archivio"><i>🗄</i><span>Archivio</span></a>
+    <a href="#/impostazioni" data-v="impostazioni"><i>⚙</i><span>Impostazioni</span></a>
+    <a href="#/guida" data-v="guida"><i>❓</i><span>Guida</span></a>
+  </nav>
+
+  <!-- console di lancio -->
+  <form class="console vetro" id="console" autocomplete="off">
+    <div class="sheet-testa"><span class="grabber" aria-hidden="true"></span><b>Nuova ricerca</b><button type="button" class="chiudi-foglio" id="chiudi-console" aria-label="Chiudi">Annulla</button></div>
+    <div class="console-riga">
+      <label class="visivamente-nascosta" for="prodotto">Prodotto da cercare</label>
+      <input id="prodotto" placeholder="Cosa cerchiamo? es. Dyson V15" maxlength="120" required>
+      <button type="button" class="btn vetro" id="apri-rotta" aria-expanded="false" aria-controls="rotta">Rotta ▾</button>
+      <button type="submit" class="btn lancio" id="lancia">🚀 Lancia</button>
+    </div>
+    <div class="rotta" id="rotta" hidden>
+      <label>Prezzo minimo <input id="f-min" inputmode="decimal" placeholder="€"></label>
+      <label>Avvisami sotto <input id="f-max" inputmode="decimal" placeholder="€"></label>
+      <label>Spedizione al massimo <input id="f-sped" inputmode="decimal" placeholder="€ (0 = gratis)"></label>
+      <label>Fiducia minima <input id="f-fid" type="number" min="0" max="100" step="5" placeholder="0-100"></label>
+      <label>Condizione <select id="f-cond"><option value="tutte">Tutte</option><option value="nuovo">Nuovo</option><option value="usato">Usato</option><option value="ricondizionato">Ricondizionato</option></select></label>
+      <label>Zona <select id="f-area"><option value="mondo">Tutto il mondo</option><option value="ue">Unione Europea</option><option value="it">Solo Italia</option></select></label>
+      <label>Negozi extra-UE <select id="f-extra"><option value="con_stima">Con stima IVA e dazi</option><option value="includi">Senza stima</option><option value="escludi">Escludi</option></select></label>
+      <label>Per <select id="f-giorni"><option value="1">1 giorno</option><option value="3">3 giorni</option><option value="7">7 giorni</option><option value="14">14 giorni</option><option value="30">30 giorni</option><option value="60">60 giorni</option></select></label>
+      <label>Ogni <select id="f-ogni"><option value="1">1 ora</option><option value="3">3 ore</option><option value="6">6 ore</option><option value="12">12 ore</option><option value="24">24 ore</option></select></label>
+      <label class="largo">Parole obbligatorie <input id="f-includi" placeholder="es. garanzia italia"></label>
+      <label class="largo">Escludi parole <input id="f-escludi" placeholder="es. cover, rotto, solo scatola"></label>
+      <div class="siti-scelta largo"><span id="f-siti-riassunto">Tutti i siti</span> <button type="button" class="btn piccolo vetro" id="f-siti-apri">Scegli i siti…</button></div>
+      <label class="spunta"><input type="checkbox" id="f-esatta" checked> Ricerca esatta: il prodotto nel titolo</label>
+      <label class="spunta"><input type="checkbox" id="f-descr" checked> Specifiche (64 GB…) anche nella descrizione</label>
+      <label class="spunta"><input type="checkbox" id="f-disp"> Solo disponibili</label>
+      <label class="spunta"><input type="checkbox" id="f-facebook"> Prova anche Facebook Marketplace (sperimentale)</label>
+    </div>
+  </form>
+</div>
+
+<!-- ============ cabina -->
+<div id="cabina" class="cabina" hidden>
+
+
+  <main id="spazio" class="spazio" aria-label="Le tue ricerche come pianeti">
+    <button class="sole" id="sole" aria-label="Il nucleo: stato">
+      <span class="sole-corona" aria-hidden="true"></span>
+      <span class="sole-testo"><b id="sole-titolo">NUCLEO</b><small id="sole-stato">in ascolto</small></span>
+    </button>
+    <div id="pianeti" class="pianeti"></div>
+    <div id="vuoto" class="vuoto-cosmo" hidden>
+      <h2>Il tuo universo è vuoto</h2>
+      <p>Scrivi un prodotto qui sotto e premi <b>Lancia</b>: diventa un pianeta in orbita.<br>Il nucleo lo controllerà da solo su tutti i siti, giorno e notte.</p>
+    </div>
+  </main>
+
+  <aside class="radio vetro" aria-label="Radio di bordo">
+    <div class="radio-testa"><span class="led" id="led"></span> Radio di bordo</div>
+    <ol id="radio" aria-live="polite"></ol>
+  </aside>
+
+</div>
+
+<!-- iPhone: barra a schede in basso, foglio «Altro», velo -->
+<div id="velo" class="velo" hidden></div>
+<nav class="tabbar" id="tabbar" aria-label="Navigazione">
+  <a href="#/" data-t="universo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M3.2 15.2c3.4 2.2 13.8-1.6 17.6-6.4"/></svg><span>Universo</span></a>
+  <a href="#/vetrina" data-t="vetrina"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.5h13.6l-1 11.5H6.2z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Vetrina</span></a>
+  <button type="button" class="tab-nuova" id="tab-nuova" aria-label="Nuova ricerca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+  <a href="#/ricerche" data-t="ricerche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.6" cy="10.6" r="6"/><path d="m15.2 15.2 4.6 4.6"/></svg><span>Ricerche</span></a>
+  <button type="button" id="tab-altro" data-t="altro" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18.5" cy="12" r="1.5"/></svg><span>Altro</span><b class="conta" id="conta-verifiche-t" hidden></b></button>
+</nav>
+<section class="foglio-basso vetro" id="altro" hidden aria-label="Altre schermate">
+  <div class="sheet-testa"><span class="grabber" aria-hidden="true"></span><b>Altro</b><button type="button" class="chiudi-foglio" id="chiudi-altro">Fine</button></div>
+  <ul class="lista-ios">
+    <li><a href="#/statistiche"><i>📊</i><span>Statistiche</span></a></li>
+    <li><a href="#/medagliere"><i>✦</i><span>Medagliere</span></a></li>
+    <li><a href="#/siti"><i>🛰</i><span>Siti</span></a></li>
+    <li><a href="#/verifiche"><i>🛡</i><span>Verifiche</span></a></li>
+    <li><a href="#/archivio"><i>🗄</i><span>Archivio</span></a></li>
+    <li><a href="#/impostazioni"><i>⚙</i><span>Impostazioni</span></a></li>
+    <li><a href="#/guida"><i>❓</i><span>Guida</span></a></li>
+  </ul>
+</section>
+
+<!-- schermate a pieno schermo -->
+<section id="schermata" class="schermata" hidden aria-labelledby="sch-titolo" tabindex="-1">
+  <header class="sch-testa"><div><h1 id="sch-titolo"></h1><p id="sch-sotto"></p></div><div class="sch-azioni" id="sch-azioni"></div></header>
+  <div class="sch-corpo" id="sch-corpo"></div>
+</section>
+
+<!-- missione: il dettaglio di un pianeta -->
+<section id="missione" class="missione" hidden aria-labelledby="mis-titolo" tabindex="-1"></section>
+
+<dialog id="finestra" class="finestra vetro" aria-labelledby="fin-titolo"><div id="finestra-corpo"></div></dialog>
+<div id="avvisi" class="avvisi" aria-live="assertive"></div>
+</body>
+</html>

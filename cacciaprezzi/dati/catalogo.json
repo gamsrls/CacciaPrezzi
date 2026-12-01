@@ -1,0 +1,1619 @@
+{
+ "versione": 1,
+ "nota": "Indirizzi di ricerca scritti a mano e NON provati dal vivo: ogni sito parte come «Da provare». Usa «Prova i siti» per verificarli.",
+ "siti": [
+  {
+   "nome": "unieuro",
+   "etichetta": "Unieuro",
+   "paese": "it",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.unieuro.it/online/?q={q}"
+  },
+  {
+   "nome": "mediaworld",
+   "etichetta": "MediaWorld",
+   "paese": "it",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.mediaworld.it/it/search.html?query={q}"
+  },
+  {
+   "nome": "euronics",
+   "etichetta": "Euronics",
+   "paese": "it",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.euronics.it/search?q={q}"
+  },
+  {
+   "nome": "leroymerlin_it",
+   "etichetta": "Leroy Merlin",
+   "paese": "it",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.leroymerlin.it/search?q={q}"
+  },
+  {
+   "nome": "bricoio",
+   "etichetta": "Brico io",
+   "paese": "it",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.bricoio.it/catalogsearch/result/?q={q}"
+  },
+  {
+   "nome": "manomano_it",
+   "etichetta": "ManoMano",
+   "paese": "it",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.manomano.it/recherche/{q}"
+  },
+  {
+   "nome": "ikea_it",
+   "etichetta": "IKEA",
+   "paese": "it",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.ikea.com/it/it/search/?q={q}"
+  },
+  {
+   "nome": "decathlon_it",
+   "etichetta": "Decathlon",
+   "paese": "it",
+   "categoria": "sport",
+   "tipo": "negozio",
+   "modello": "https://www.decathlon.it/search?Ntt={q}"
+  },
+  {
+   "nome": "zalando_it",
+   "etichetta": "Zalando",
+   "paese": "it",
+   "categoria": "moda",
+   "tipo": "negozio",
+   "modello": "https://www.zalando.it/catalogo/?q={q}"
+  },
+  {
+   "nome": "asos_it",
+   "etichetta": "ASOS",
+   "paese": "it",
+   "categoria": "moda",
+   "tipo": "negozio",
+   "modello": "https://www.asos.com/it/search/?q={q}"
+  },
+  {
+   "nome": "ibs",
+   "etichetta": "IBS",
+   "paese": "it",
+   "categoria": "libri e media",
+   "tipo": "negozio",
+   "modello": "https://www.ibs.it/search/?query={q}"
+  },
+  {
+   "nome": "lafeltrinelli",
+   "etichetta": "laFeltrinelli",
+   "paese": "it",
+   "categoria": "libri e media",
+   "tipo": "negozio",
+   "modello": "https://www.lafeltrinelli.it/search?q={q}"
+  },
+  {
+   "nome": "subito",
+   "etichetta": "Subito (usato)",
+   "paese": "it",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.subito.it/annunci-italia/vendita/usato/?q={q}"
+  },
+  {
+   "nome": "vinted_it",
+   "etichetta": "Vinted (usato)",
+   "paese": "it",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.vinted.it/catalog?search_text={q}"
+  },
+  {
+   "nome": "bing_it",
+   "etichetta": "Bing Shopping",
+   "paese": "it",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.bing.com/shop?q={q}&cc=it"
+  },
+  {
+   "nome": "amazon_de",
+   "etichetta": "Amazon.de",
+   "paese": "de",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.de/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "ebay_de",
+   "etichetta": "eBay.de",
+   "paese": "de",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.ebay.de/sch/i.html?_nkw={q}&LH_BIN=1&LH_ItemCondition=1000&_sop=15&_ipg=60",
+   "estrattore": "ebay"
+  },
+  {
+   "nome": "google_de",
+   "etichetta": "Google Shopping (DE)",
+   "paese": "de",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.google.de/search?q={q}&udm=28&hl=de&gl=de",
+   "estrattore": "google"
+  },
+  {
+   "nome": "idealo_de",
+   "etichetta": "idealo.de",
+   "paese": "de",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q={q}",
+   "estrattore": "idealo"
+  },
+  {
+   "nome": "geizhals_de",
+   "etichetta": "Geizhals",
+   "paese": "de",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://geizhals.de/?fs={q}"
+  },
+  {
+   "nome": "mediamarkt_de",
+   "etichetta": "MediaMarkt (DE)",
+   "paese": "de",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.mediamarkt.de/de/search.html?query={q}"
+  },
+  {
+   "nome": "saturn_de",
+   "etichetta": "Saturn",
+   "paese": "de",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.saturn.de/de/search.html?query={q}"
+  },
+  {
+   "nome": "otto_de",
+   "etichetta": "OTTO",
+   "paese": "de",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.otto.de/suche/{q-}/"
+  },
+  {
+   "nome": "kaufland_de",
+   "etichetta": "Kaufland",
+   "paese": "de",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.kaufland.de/s/?search_value={q}"
+  },
+  {
+   "nome": "amazon_fr",
+   "etichetta": "Amazon.fr",
+   "paese": "fr",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.fr/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "ebay_fr",
+   "etichetta": "eBay.fr",
+   "paese": "fr",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.ebay.fr/sch/i.html?_nkw={q}&LH_BIN=1&LH_ItemCondition=1000&_sop=15&_ipg=60",
+   "estrattore": "ebay"
+  },
+  {
+   "nome": "google_fr",
+   "etichetta": "Google Shopping (FR)",
+   "paese": "fr",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.google.fr/search?q={q}&udm=28&hl=fr&gl=fr",
+   "estrattore": "google"
+  },
+  {
+   "nome": "cdiscount",
+   "etichetta": "Cdiscount",
+   "paese": "fr",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.cdiscount.com/search/10/{q-}.html"
+  },
+  {
+   "nome": "fnac_fr",
+   "etichetta": "Fnac",
+   "paese": "fr",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.fnac.com/SearchResult/ResultList.aspx?Search={q}"
+  },
+  {
+   "nome": "darty",
+   "etichetta": "Darty",
+   "paese": "fr",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.darty.com/nav/recherche?text={q}"
+  },
+  {
+   "nome": "boulanger",
+   "etichetta": "Boulanger",
+   "paese": "fr",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.boulanger.com/resultats?tr={q}"
+  },
+  {
+   "nome": "manomano_fr",
+   "etichetta": "ManoMano (FR)",
+   "paese": "fr",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.manomano.fr/recherche/{q}"
+  },
+  {
+   "nome": "amazon_es",
+   "etichetta": "Amazon.es",
+   "paese": "es",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.es/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "ebay_es",
+   "etichetta": "eBay.es",
+   "paese": "es",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.ebay.es/sch/i.html?_nkw={q}&LH_BIN=1&LH_ItemCondition=1000&_sop=15&_ipg=60",
+   "estrattore": "ebay"
+  },
+  {
+   "nome": "google_es",
+   "etichetta": "Google Shopping (ES)",
+   "paese": "es",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.google.es/search?q={q}&udm=28&hl=es&gl=es",
+   "estrattore": "google"
+  },
+  {
+   "nome": "pccomponentes",
+   "etichetta": "PcComponentes",
+   "paese": "es",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.pccomponentes.com/buscar/?query={q}"
+  },
+  {
+   "nome": "mediamarkt_es",
+   "etichetta": "MediaMarkt (ES)",
+   "paese": "es",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.mediamarkt.es/es/search.html?query={q}"
+  },
+  {
+   "nome": "amazon_nl",
+   "etichetta": "Amazon.nl",
+   "paese": "nl",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.nl/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "ebay_nl",
+   "etichetta": "eBay.nl",
+   "paese": "nl",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.ebay.nl/sch/i.html?_nkw={q}&LH_BIN=1&LH_ItemCondition=1000&_sop=15&_ipg=60",
+   "estrattore": "ebay"
+  },
+  {
+   "nome": "google_nl",
+   "etichetta": "Google Shopping (NL)",
+   "paese": "nl",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.google.nl/search?q={q}&udm=28&hl=nl&gl=nl",
+   "estrattore": "google"
+  },
+  {
+   "nome": "bol",
+   "etichetta": "bol.com",
+   "paese": "nl",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.bol.com/nl/nl/s/?searchtext={q}"
+  },
+  {
+   "nome": "coolblue_nl",
+   "etichetta": "Coolblue",
+   "paese": "nl",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.coolblue.nl/zoeken?query={q}"
+  },
+  {
+   "nome": "mediamarkt_nl",
+   "etichetta": "MediaMarkt (NL)",
+   "paese": "nl",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.mediamarkt.nl/nl/search.html?query={q}"
+  },
+  {
+   "nome": "google_be",
+   "etichetta": "Google Shopping (BE)",
+   "paese": "be",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.google.be/search?q={q}&udm=28&hl=nl&gl=be",
+   "estrattore": "google"
+  },
+  {
+   "nome": "coolblue_be",
+   "etichetta": "Coolblue (BE)",
+   "paese": "be",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.coolblue.be/nl/zoeken?query={q}"
+  },
+  {
+   "nome": "google_at",
+   "etichetta": "Google Shopping (AT)",
+   "paese": "at",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.google.at/search?q={q}&udm=28&hl=de&gl=at",
+   "estrattore": "google"
+  },
+  {
+   "nome": "mediamarkt_at",
+   "etichetta": "MediaMarkt (AT)",
+   "paese": "at",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.mediamarkt.at/de/search.html?query={q}"
+  },
+  {
+   "nome": "google_pt",
+   "etichetta": "Google Shopping (PT)",
+   "paese": "pt",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.google.pt/search?q={q}&udm=28&hl=pt&gl=pt",
+   "estrattore": "google"
+  },
+  {
+   "nome": "worten_pt",
+   "etichetta": "Worten",
+   "paese": "pt",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.worten.pt/search?query={q}"
+  },
+  {
+   "nome": "aliexpress",
+   "etichetta": "AliExpress",
+   "paese": "mondo",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://it.aliexpress.com/wholesale?SearchText={q}"
+  },
+  {
+   "nome": "temu",
+   "etichetta": "Temu",
+   "paese": "mondo",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.temu.com/it/search_result.html?search_key={q}"
+  },
+  {
+   "nome": "shein_it",
+   "etichetta": "SHEIN",
+   "paese": "mondo",
+   "categoria": "moda",
+   "tipo": "marketplace",
+   "modello": "https://it.shein.com/pdsearch/{q}/"
+  },
+  {
+   "nome": "etsy_it",
+   "etichetta": "Etsy",
+   "paese": "mondo",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.etsy.com/it/search?q={q}"
+  },
+  {
+   "nome": "amazon_us",
+   "etichetta": "Amazon.com",
+   "paese": "us",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.com/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "ebay_us",
+   "etichetta": "eBay.com",
+   "paese": "us",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.ebay.com/sch/i.html?_nkw={q}&LH_BIN=1&LH_ItemCondition=1000&_sop=15&_ipg=60",
+   "estrattore": "ebay"
+  },
+  {
+   "nome": "google_us",
+   "etichetta": "Google Shopping (US)",
+   "paese": "us",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.google.com/search?q={q}&udm=28&hl=en&gl=us",
+   "estrattore": "google"
+  },
+  {
+   "nome": "walmart_us",
+   "etichetta": "Walmart",
+   "paese": "us",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.walmart.com/search?q={q}"
+  },
+  {
+   "nome": "target_us",
+   "etichetta": "Target",
+   "paese": "us",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.target.com/s?searchTerm={q}"
+  },
+  {
+   "nome": "bestbuy_us",
+   "etichetta": "Best Buy",
+   "paese": "us",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.bestbuy.com/site/searchpage.jsp?st={q}"
+  },
+  {
+   "nome": "newegg_us",
+   "etichetta": "Newegg",
+   "paese": "us",
+   "categoria": "elettronica",
+   "tipo": "marketplace",
+   "modello": "https://www.newegg.com/p/pl?d={q}"
+  },
+  {
+   "nome": "bhphoto_us",
+   "etichetta": "B&H Photo",
+   "paese": "us",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.bhphotovideo.com/c/search?q={q}"
+  },
+  {
+   "nome": "homedepot_us",
+   "etichetta": "The Home Depot",
+   "paese": "us",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.homedepot.com/s/{q}"
+  },
+  {
+   "nome": "lowes_us",
+   "etichetta": "Lowe's",
+   "paese": "us",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.lowes.com/search?searchTerm={q}"
+  },
+  {
+   "nome": "wayfair_us",
+   "etichetta": "Wayfair",
+   "paese": "us",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.wayfair.com/keyword.php?keyword={q}"
+  },
+  {
+   "nome": "etsy_us",
+   "etichetta": "Etsy (USD)",
+   "paese": "us",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.etsy.com/search?q={q}"
+  },
+  {
+   "nome": "temu_us",
+   "etichetta": "Temu (USD)",
+   "paese": "us",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.temu.com/search_result.html?search_key={q}"
+  },
+  {
+   "nome": "aliexpress_cn",
+   "etichetta": "AliExpress (USD)",
+   "paese": "cn",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.aliexpress.com/wholesale?SearchText={q}",
+   "valuta": "USD"
+  },
+  {
+   "nome": "amazon_ca",
+   "etichetta": "Amazon.ca",
+   "paese": "ca",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.ca/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "ebay_ca",
+   "etichetta": "eBay.ca",
+   "paese": "ca",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.ebay.ca/sch/i.html?_nkw={q}&LH_BIN=1&LH_ItemCondition=1000&_sop=15&_ipg=60",
+   "estrattore": "ebay"
+  },
+  {
+   "nome": "bestbuy_ca",
+   "etichetta": "Best Buy (CA)",
+   "paese": "ca",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.bestbuy.ca/en-ca/search?search={q}"
+  },
+  {
+   "nome": "canadiantire_ca",
+   "etichetta": "Canadian Tire",
+   "paese": "ca",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.canadiantire.ca/en/search-results.html?q={q}"
+  },
+  {
+   "nome": "walmart_ca",
+   "etichetta": "Walmart (CA)",
+   "paese": "ca",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.walmart.ca/search?q={q}"
+  },
+  {
+   "nome": "amazon_mx",
+   "etichetta": "Amazon.com.mx",
+   "paese": "mx",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.com.mx/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "mercadolibre_mx",
+   "etichetta": "Mercado Libre (MX)",
+   "paese": "mx",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://listado.mercadolibre.com.mx/{q-}"
+  },
+  {
+   "nome": "amazon_br",
+   "etichetta": "Amazon.com.br",
+   "paese": "br",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.com.br/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "mercadolivre_br",
+   "etichetta": "Mercado Livre (BR)",
+   "paese": "br",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://lista.mercadolivre.com.br/{q-}"
+  },
+  {
+   "nome": "magalu_br",
+   "etichetta": "Magazine Luiza",
+   "paese": "br",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.magazineluiza.com.br/busca/{q}/"
+  },
+  {
+   "nome": "mercadolibre_ar",
+   "etichetta": "Mercado Libre (AR)",
+   "paese": "ar",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://listado.mercadolibre.com.ar/{q-}"
+  },
+  {
+   "nome": "mercadolibre_cl",
+   "etichetta": "Mercado Libre (CL)",
+   "paese": "cl",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://listado.mercadolibre.cl/{q-}"
+  },
+  {
+   "nome": "mercadolibre_co",
+   "etichetta": "Mercado Libre (CO)",
+   "paese": "co",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://listado.mercadolibre.com.co/{q-}"
+  },
+  {
+   "nome": "amazon_uk",
+   "etichetta": "Amazon.co.uk",
+   "paese": "gb",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.co.uk/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "ebay_uk",
+   "etichetta": "eBay.co.uk",
+   "paese": "gb",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.ebay.co.uk/sch/i.html?_nkw={q}&LH_BIN=1&LH_ItemCondition=1000&_sop=15&_ipg=60",
+   "estrattore": "ebay"
+  },
+  {
+   "nome": "google_uk",
+   "etichetta": "Google Shopping (UK)",
+   "paese": "gb",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.google.co.uk/search?q={q}&udm=28&hl=en&gl=gb",
+   "estrattore": "google"
+  },
+  {
+   "nome": "argos_uk",
+   "etichetta": "Argos",
+   "paese": "gb",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.argos.co.uk/search/{q-}/"
+  },
+  {
+   "nome": "currys_uk",
+   "etichetta": "Currys",
+   "paese": "gb",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.currys.co.uk/search?q={q}"
+  },
+  {
+   "nome": "johnlewis_uk",
+   "etichetta": "John Lewis",
+   "paese": "gb",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.johnlewis.com/search?search-term={q}"
+  },
+  {
+   "nome": "very_uk",
+   "etichetta": "Very",
+   "paese": "gb",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.very.co.uk/e/q/{q-}.end"
+  },
+  {
+   "nome": "screwfix_uk",
+   "etichetta": "Screwfix",
+   "paese": "gb",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.screwfix.com/search?search={q}"
+  },
+  {
+   "nome": "bq_uk",
+   "etichetta": "B&Q",
+   "paese": "gb",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.diy.com/search?term={q}"
+  },
+  {
+   "nome": "pricerunner_uk",
+   "etichetta": "PriceRunner (UK)",
+   "paese": "gb",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.pricerunner.com/results?q={q}"
+  },
+  {
+   "nome": "galaxus_ch",
+   "etichetta": "Galaxus",
+   "paese": "ch",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.galaxus.ch/en/search?q={q}"
+  },
+  {
+   "nome": "digitec_ch",
+   "etichetta": "Digitec",
+   "paese": "ch",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.digitec.ch/en/search?q={q}"
+  },
+  {
+   "nome": "ricardo_ch",
+   "etichetta": "Ricardo (usato)",
+   "paese": "ch",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.ricardo.ch/en/s/{q}/"
+  },
+  {
+   "nome": "komplett_no",
+   "etichetta": "Komplett",
+   "paese": "no",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.komplett.no/search?q={q}"
+  },
+  {
+   "nome": "prisjakt_no",
+   "etichetta": "Prisjakt (NO)",
+   "paese": "no",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.prisjakt.no/search?search={q}"
+  },
+  {
+   "nome": "trendyol_tr",
+   "etichetta": "Trendyol",
+   "paese": "tr",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.trendyol.com/sr?q={q}"
+  },
+  {
+   "nome": "hepsiburada_tr",
+   "etichetta": "Hepsiburada",
+   "paese": "tr",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.hepsiburada.com/ara?q={q}"
+  },
+  {
+   "nome": "amazon_tr",
+   "etichetta": "Amazon.com.tr",
+   "paese": "tr",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.com.tr/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "amazon_se",
+   "etichetta": "Amazon.se",
+   "paese": "se",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.se/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "elgiganten_se",
+   "etichetta": "Elgiganten (SE)",
+   "paese": "se",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.elgiganten.se/search?SearchTerm={q}"
+  },
+  {
+   "nome": "prisjakt_se",
+   "etichetta": "Prisjakt (SE)",
+   "paese": "se",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.prisjakt.nu/search?search={q}"
+  },
+  {
+   "nome": "elgiganten_dk",
+   "etichetta": "Elgiganten (DK)",
+   "paese": "dk",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.elgiganten.dk/search?SearchTerm={q}"
+  },
+  {
+   "nome": "amazon_pl",
+   "etichetta": "Amazon.pl",
+   "paese": "pl",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.pl/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "allegro_pl",
+   "etichetta": "Allegro",
+   "paese": "pl",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://allegro.pl/listing?string={q}"
+  },
+  {
+   "nome": "ceneo_pl",
+   "etichetta": "Ceneo",
+   "paese": "pl",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.ceneo.pl/;szukaj-{q}"
+  },
+  {
+   "nome": "olx_pl",
+   "etichetta": "OLX (PL, usato)",
+   "paese": "pl",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.olx.pl/oferty/q-{q-}/"
+  },
+  {
+   "nome": "mediaexpert_pl",
+   "etichetta": "Media Expert",
+   "paese": "pl",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.mediaexpert.pl/search?query[querystring]={q}"
+  },
+  {
+   "nome": "morele_pl",
+   "etichetta": "Morele",
+   "paese": "pl",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.morele.net/wyszukiwarka/?q={q}"
+  },
+  {
+   "nome": "alza_cz",
+   "etichetta": "Alza (CZ)",
+   "paese": "cz",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.alza.cz/search.htm?exps={q}"
+  },
+  {
+   "nome": "heureka_cz",
+   "etichetta": "Heureka",
+   "paese": "cz",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.heureka.cz/?h%5Bfraze%5D={q}"
+  },
+  {
+   "nome": "arukereso_hu",
+   "etichetta": "Árukereső",
+   "paese": "hu",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.arukereso.hu/CategorySearch.php?st={q}"
+  },
+  {
+   "nome": "emag_hu",
+   "etichetta": "eMAG (HU)",
+   "paese": "hu",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.emag.hu/search/{q-}"
+  },
+  {
+   "nome": "emag_ro",
+   "etichetta": "eMAG (RO)",
+   "paese": "ro",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.emag.ro/search/{q-}"
+  },
+  {
+   "nome": "altex_ro",
+   "etichetta": "Altex",
+   "paese": "ro",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://altex.ro/cauta/?q={q}"
+  },
+  {
+   "nome": "emag_bg",
+   "etichetta": "eMAG (BG)",
+   "paese": "bg",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.emag.bg/search/{q-}"
+  },
+  {
+   "nome": "amazon_ie",
+   "etichetta": "Amazon.ie",
+   "paese": "ie",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.ie/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "ebay_ie",
+   "etichetta": "eBay.ie",
+   "paese": "ie",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.ebay.ie/sch/i.html?_nkw={q}&LH_BIN=1&LH_ItemCondition=1000&_sop=15&_ipg=60",
+   "estrattore": "ebay"
+  },
+  {
+   "nome": "verkkokauppa_fi",
+   "etichetta": "Verkkokauppa.com",
+   "paese": "fi",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.verkkokauppa.com/fi/search?query={q}"
+  },
+  {
+   "nome": "skroutz_gr",
+   "etichetta": "Skroutz",
+   "paese": "gr",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.skroutz.gr/search?keyphrase={q}"
+  },
+  {
+   "nome": "rueducommerce_fr",
+   "etichetta": "Rue du Commerce",
+   "paese": "fr",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.rueducommerce.fr/rechercher/{q-}"
+  },
+  {
+   "nome": "ldlc_fr",
+   "etichetta": "LDLC",
+   "paese": "fr",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.ldlc.com/recherche/{q}/"
+  },
+  {
+   "nome": "decathlon_fr",
+   "etichetta": "Decathlon (FR)",
+   "paese": "fr",
+   "categoria": "sport",
+   "tipo": "negozio",
+   "modello": "https://www.decathlon.fr/search?Ntt={q}"
+  },
+  {
+   "nome": "elcorteingles_es",
+   "etichetta": "El Corte Inglés",
+   "paese": "es",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.elcorteingles.es/search/?s={q}"
+  },
+  {
+   "nome": "worten_es",
+   "etichetta": "Worten (ES)",
+   "paese": "es",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.worten.es/search?query={q}"
+  },
+  {
+   "nome": "fnac_es",
+   "etichetta": "Fnac (ES)",
+   "paese": "es",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.fnac.es/SearchResult/ResultList.aspx?Search={q}"
+  },
+  {
+   "nome": "wallapop_es",
+   "etichetta": "Wallapop (usato)",
+   "paese": "es",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://es.wallapop.com/app/search?keywords={q}"
+  },
+  {
+   "nome": "conrad_de",
+   "etichetta": "Conrad",
+   "paese": "de",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.conrad.de/de/search.html?search={q}"
+  },
+  {
+   "nome": "notebooksbilliger_de",
+   "etichetta": "Notebooksbilliger",
+   "paese": "de",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.notebooksbilliger.de/produkte/{q}"
+  },
+  {
+   "nome": "alternate_de",
+   "etichetta": "Alternate",
+   "paese": "de",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.alternate.de/listing.xhtml?q={q}"
+  },
+  {
+   "nome": "mindfactory_de",
+   "etichetta": "Mindfactory",
+   "paese": "de",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.mindfactory.de/search_result.php?search_query={q}"
+  },
+  {
+   "nome": "hornbach_de",
+   "etichetta": "Hornbach",
+   "paese": "de",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.hornbach.de/s/{q}"
+  },
+  {
+   "nome": "obi_de",
+   "etichetta": "OBI",
+   "paese": "de",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.obi.de/search/{q}/"
+  },
+  {
+   "nome": "kleinanzeigen_de",
+   "etichetta": "Kleinanzeigen (usato)",
+   "paese": "de",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.kleinanzeigen.de/s-{q-}/k0"
+  },
+  {
+   "nome": "bol_be",
+   "etichetta": "bol.com (BE)",
+   "paese": "be",
+   "categoria": "generale",
+   "tipo": "negozio",
+   "modello": "https://www.bol.com/be/nl/s/?searchtext={q}"
+  },
+  {
+   "nome": "marktplaats_nl",
+   "etichetta": "Marktplaats (usato)",
+   "paese": "nl",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.marktplaats.nl/q/{q-}/"
+  },
+  {
+   "nome": "geizhals_at",
+   "etichetta": "Geizhals (AT)",
+   "paese": "at",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://geizhals.at/?fs={q}"
+  },
+  {
+   "nome": "willhaben_at",
+   "etichetta": "willhaben (usato)",
+   "paese": "at",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.willhaben.at/iad/kleinanzeigen?keyword={q}"
+  },
+  {
+   "nome": "kuantokusta_pt",
+   "etichetta": "KuantoKusta",
+   "paese": "pt",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.kuantokusta.pt/search?q={q}"
+  },
+  {
+   "nome": "amazon_jp",
+   "etichetta": "Amazon.co.jp",
+   "paese": "jp",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.co.jp/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "rakuten_jp",
+   "etichetta": "Rakuten Ichiba",
+   "paese": "jp",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://search.rakuten.co.jp/search/mall/{q}/"
+  },
+  {
+   "nome": "yahoo_jp",
+   "etichetta": "Yahoo! Shopping Japan",
+   "paese": "jp",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://shopping.yahoo.co.jp/search?p={q}"
+  },
+  {
+   "nome": "kakaku_jp",
+   "etichetta": "Kakaku.com",
+   "paese": "jp",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://kakaku.com/search_results/{q}/"
+  },
+  {
+   "nome": "yodobashi_jp",
+   "etichetta": "Yodobashi Camera",
+   "paese": "jp",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.yodobashi.com/?word={q}"
+  },
+  {
+   "nome": "mercari_jp",
+   "etichetta": "Mercari (usato)",
+   "paese": "jp",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://jp.mercari.com/search?keyword={q}"
+  },
+  {
+   "nome": "coupang_kr",
+   "etichetta": "Coupang",
+   "paese": "kr",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.coupang.com/np/search?q={q}"
+  },
+  {
+   "nome": "gmarket_kr",
+   "etichetta": "Gmarket",
+   "paese": "kr",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.gmarket.co.kr/n/search?keyword={q}"
+  },
+  {
+   "nome": "amazon_sg",
+   "etichetta": "Amazon.sg",
+   "paese": "sg",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.sg/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "shopee_sg",
+   "etichetta": "Shopee (SG)",
+   "paese": "sg",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://shopee.sg/search?keyword={q}"
+  },
+  {
+   "nome": "lazada_sg",
+   "etichetta": "Lazada (SG)",
+   "paese": "sg",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.lazada.sg/catalog/?q={q}"
+  },
+  {
+   "nome": "shopee_my",
+   "etichetta": "Shopee (MY)",
+   "paese": "my",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://shopee.com.my/search?keyword={q}"
+  },
+  {
+   "nome": "lazada_my",
+   "etichetta": "Lazada (MY)",
+   "paese": "my",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.lazada.com.my/catalog/?q={q}"
+  },
+  {
+   "nome": "shopee_th",
+   "etichetta": "Shopee (TH)",
+   "paese": "th",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://shopee.co.th/search?keyword={q}"
+  },
+  {
+   "nome": "lazada_th",
+   "etichetta": "Lazada (TH)",
+   "paese": "th",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.lazada.co.th/catalog/?q={q}"
+  },
+  {
+   "nome": "tokopedia_id",
+   "etichetta": "Tokopedia",
+   "paese": "id",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.tokopedia.com/search?q={q}"
+  },
+  {
+   "nome": "shopee_id",
+   "etichetta": "Shopee (ID)",
+   "paese": "id",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://shopee.co.id/search?keyword={q}"
+  },
+  {
+   "nome": "shopee_ph",
+   "etichetta": "Shopee (PH)",
+   "paese": "ph",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://shopee.ph/search?keyword={q}"
+  },
+  {
+   "nome": "lazada_ph",
+   "etichetta": "Lazada (PH)",
+   "paese": "ph",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.lazada.com.ph/catalog/?q={q}"
+  },
+  {
+   "nome": "amazon_in",
+   "etichetta": "Amazon.in",
+   "paese": "in",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.in/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "flipkart_in",
+   "etichetta": "Flipkart",
+   "paese": "in",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.flipkart.com/search?q={q}"
+  },
+  {
+   "nome": "croma_in",
+   "etichetta": "Croma",
+   "paese": "in",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.croma.com/searchB?q={q}"
+  },
+  {
+   "nome": "reliancedigital_in",
+   "etichetta": "Reliance Digital",
+   "paese": "in",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.reliancedigital.in/search?q={q}"
+  },
+  {
+   "nome": "amazon_au",
+   "etichetta": "Amazon.com.au",
+   "paese": "au",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.com.au/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "ebay_au",
+   "etichetta": "eBay.com.au",
+   "paese": "au",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.ebay.com.au/sch/i.html?_nkw={q}&LH_BIN=1&LH_ItemCondition=1000&_sop=15&_ipg=60",
+   "estrattore": "ebay"
+  },
+  {
+   "nome": "google_au",
+   "etichetta": "Google Shopping (AU)",
+   "paese": "au",
+   "categoria": "comparatori",
+   "tipo": "comparatore",
+   "modello": "https://www.google.com.au/search?q={q}&udm=28&hl=en&gl=au",
+   "estrattore": "google"
+  },
+  {
+   "nome": "jbhifi_au",
+   "etichetta": "JB Hi-Fi",
+   "paese": "au",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.jbhifi.com.au/search?query={q}"
+  },
+  {
+   "nome": "kogan_au",
+   "etichetta": "Kogan",
+   "paese": "au",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.kogan.com/au/shop/?q={q}"
+  },
+  {
+   "nome": "bunnings_au",
+   "etichetta": "Bunnings",
+   "paese": "au",
+   "categoria": "casa e bricolage",
+   "tipo": "negozio",
+   "modello": "https://www.bunnings.com.au/search/products?q={q}"
+  },
+  {
+   "nome": "officeworks_au",
+   "etichetta": "Officeworks",
+   "paese": "au",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.officeworks.com.au/shop/officeworks/search?q={q}"
+  },
+  {
+   "nome": "catch_au",
+   "etichetta": "Catch",
+   "paese": "au",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.catch.com.au/search?query={q}"
+  },
+  {
+   "nome": "trademe_nz",
+   "etichetta": "Trade Me (usato)",
+   "paese": "nz",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.trademe.co.nz/a/search?search_string={q}"
+  },
+  {
+   "nome": "pbtech_nz",
+   "etichetta": "PB Tech",
+   "paese": "nz",
+   "categoria": "elettronica",
+   "tipo": "negozio",
+   "modello": "https://www.pbtech.co.nz/search?sf={q}"
+  },
+  {
+   "nome": "amazon_ae",
+   "etichetta": "Amazon.ae",
+   "paese": "ae",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.ae/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "noon_ae",
+   "etichetta": "Noon (UAE)",
+   "paese": "ae",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.noon.com/uae-en/search/?q={q}"
+  },
+  {
+   "nome": "amazon_sa",
+   "etichetta": "Amazon.sa",
+   "paese": "sa",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.sa/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "noon_sa",
+   "etichetta": "Noon (Arabia Saudita)",
+   "paese": "sa",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.noon.com/saudi-en/search/?q={q}"
+  },
+  {
+   "nome": "amazon_eg",
+   "etichetta": "Amazon.eg",
+   "paese": "eg",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.eg/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "takealot_za",
+   "etichetta": "Takealot",
+   "paese": "za",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.takealot.com/all?qsearch={q}"
+  },
+  {
+   "nome": "amazon_za",
+   "etichetta": "Amazon.co.za",
+   "paese": "za",
+   "categoria": "generale",
+   "tipo": "marketplace",
+   "modello": "https://www.amazon.co.za/s?k={q}",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "backmarket_it",
+   "etichetta": "Back Market (ricondizionato)",
+   "paese": "it",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.backmarket.it/it-it/search?q={q}"
+  },
+  {
+   "nome": "refurbed_it",
+   "etichetta": "refurbed (ricondizionato)",
+   "paese": "it",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.refurbed.it/search/?query={q}"
+  },
+  {
+   "nome": "swappie_it",
+   "etichetta": "Swappie (ricondizionato)",
+   "paese": "it",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://swappie.com/it/search/?q={q}"
+  },
+  {
+   "nome": "ebay_it_usato",
+   "etichetta": "eBay.it usato",
+   "paese": "it",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.ebay.it/sch/i.html?_nkw={q}&LH_BIN=1&LH_ItemCondition=3000&_sop=15&_ipg=60",
+   "estrattore": "ebay"
+  },
+  {
+   "nome": "amazon_it_usato",
+   "etichetta": "Amazon.it usato e seminuovo",
+   "paese": "it",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.amazon.it/s?k={q}&i=warehouse-deals",
+   "estrattore": "amazon"
+  },
+  {
+   "nome": "backmarket_de",
+   "etichetta": "Back Market (DE)",
+   "paese": "de",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.backmarket.de/de-de/search?q={q}"
+  },
+  {
+   "nome": "rebuy_de",
+   "etichetta": "reBuy",
+   "paese": "de",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.rebuy.de/kaufen/suchen?q={q}"
+  },
+  {
+   "nome": "ebay_de_usato",
+   "etichetta": "eBay.de usato",
+   "paese": "de",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.ebay.de/sch/i.html?_nkw={q}&LH_BIN=1&LH_ItemCondition=3000&_sop=15&_ipg=60",
+   "estrattore": "ebay"
+  },
+  {
+   "nome": "backmarket_fr",
+   "etichetta": "Back Market (FR)",
+   "paese": "fr",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.backmarket.fr/fr-fr/search?q={q}"
+  },
+  {
+   "nome": "leboncoin_fr",
+   "etichetta": "leboncoin (usato)",
+   "paese": "fr",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.leboncoin.fr/recherche?text={q}"
+  },
+  {
+   "nome": "backmarket_es",
+   "etichetta": "Back Market (ES)",
+   "paese": "es",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.backmarket.es/es-es/search?q={q}"
+  },
+  {
+   "nome": "milanuncios_es",
+   "etichetta": "Milanuncios (usato)",
+   "paese": "es",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.milanuncios.com/anuncios/?s={q}"
+  },
+  {
+   "nome": "backmarket_uk",
+   "etichetta": "Back Market (UK)",
+   "paese": "gb",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.backmarket.co.uk/en-gb/search?q={q}"
+  },
+  {
+   "nome": "gumtree_uk",
+   "etichetta": "Gumtree (usato)",
+   "paese": "gb",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.gumtree.com/search?q={q}"
+  },
+  {
+   "nome": "backmarket_us",
+   "etichetta": "Back Market (US)",
+   "paese": "us",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.backmarket.com/en-us/search?q={q}"
+  },
+  {
+   "nome": "mercari_us",
+   "etichetta": "Mercari (usato)",
+   "paese": "us",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.mercari.com/search/?keyword={q}"
+  },
+  {
+   "nome": "kijiji_ca",
+   "etichetta": "Kijiji (usato)",
+   "paese": "ca",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.kijiji.ca/b-canada/{q-}/k0l0"
+  },
+  {
+   "nome": "olx_pt",
+   "etichetta": "OLX (PT, usato)",
+   "paese": "pt",
+   "categoria": "usato",
+   "tipo": "usato",
+   "modello": "https://www.olx.pt/ads/q-{q-}/"
+  }
+ ]
+}

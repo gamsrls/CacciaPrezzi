@@ -1,0 +1,44 @@
+name: Release
+# Pubblica una release quando cambia la versione su main (o a mano da Actions).
+# Tag, release e zip li crea GitHub con il suo token: nessun tag da spingere a mano.
+on:
+  push:
+    branches: [main]
+    paths:
+      - cacciaprezzi/__init__.py
+      - .github/workflows/release.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Legge la versione
+        id: v
+        run: |
+          VER=$(sed -n 's/^__version__ = "\(.*\)"/\1/p' cacciaprezzi/__init__.py)
+          echo "ver=$VER" >> "$GITHUB_OUTPUT"
+          if gh release view "v$VER" >/dev/null 2>&1; then
+            # se la release punta a una cronologia non più presente (riscrittura), la rifà da zero
+            if git rev-parse -q --verify "refs/tags/v$VER^{commit}" >/dev/null && ! git merge-base --is-ancestor "v$VER" HEAD; then
+              gh release delete "v$VER" --cleanup-tag --yes
+              echo "esiste=0" >> "$GITHUB_OUTPUT"
+            else echo "esiste=1" >> "$GITHUB_OUTPUT"; fi
+          else echo "esiste=0" >> "$GITHUB_OUTPUT"; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Crea lo zip (cartella principale cacciaprezzi/)
+        if: steps.v.outputs.esiste == '0'
+        run: git archive --format=zip --prefix=cacciaprezzi/ -o "cacciaprezzi-${{ steps.v.outputs.ver }}.zip" HEAD
+      - name: Note dal CHANGELOG
+        if: steps.v.outputs.esiste == '0'
+        run: awk -v v="${{ steps.v.outputs.ver }}" '$0 ~ "^## "v"$"{f=1;next} /^## /{f=0} f' CHANGELOG.md > note.md
+      - name: Pubblica la release
+        if: steps.v.outputs.esiste == '0'
+        run: gh release create "v${{ steps.v.outputs.ver }}" "cacciaprezzi-${{ steps.v.outputs.ver }}.zip" --target "$GITHUB_SHA" --title "CacciaPrezzi Cosmo ${{ steps.v.outputs.ver }}" --notes-file note.md
+        env:
+          GH_TOKEN: ${{ github.token }}
