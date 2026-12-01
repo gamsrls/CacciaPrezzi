@@ -16,7 +16,7 @@ services:
     restart: unless-stopped
   cacciaprezzi:
     build: { context: .., dockerfile: nas/Dockerfile }
-    image: cacciaprezzi:2.2.0
+    image: cacciaprezzi:2.2.1
     network_mode: service:tailscale
     depends_on: [tailscale]
     environment:

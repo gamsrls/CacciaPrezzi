@@ -31,7 +31,8 @@ def test_universo_schermate_impostazioni_e_filtri(negozio):
                 pg.locator(f'.pianeta[data-id="{rid}"]').click(force=True)
                 pg.locator(".podio .p1 .medaglia.oro").wait_for()
                 pg.wait_for_timeout(1300)
-                assert "1.990,00" in pg.locator(".prezzone .cifra").inner_text() and pg.locator(".sat").count() == 3 and pg.locator(".scartate li").count() >= 4
+                sync_api.expect(pg.locator(".sat")).to_have_count(3)      # aspetta che il disegno si assesti (sotto carico può arrivare in due tempi)
+                assert "1.990,00" in pg.locator(".prezzone .cifra").inner_text() and pg.locator(".scartate li").count() >= 4
                 pg.locator("#missione table.tab, #missione .carta").first.wait_for()
                 pg.locator("#missione .fiducia").first.click()
                 pg.locator("#missione .controlli-lista li").first.wait_for()

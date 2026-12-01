@@ -733,6 +733,13 @@ class Server(ThreadingHTTPServer):
             pass
         super().__init__(("0.0.0.0" if rete else "127.0.0.1", porta), Gestore)
 
+    def handle_error(self, request, client_address):
+        # Un browser che chiude la scheda a metà richiesta non è un errore: niente traceback nel log.
+        import sys
+        if isinstance(sys.exc_info()[1], (ConnectionResetError, BrokenPipeError, ConnectionAbortedError, TimeoutError)):
+            return
+        super().handle_error(request, client_address)
+
 
 def avvia(porta: int = PORTA, log=print, pianificatore_attivo: bool = True) -> Server:
     if os.environ.get("CACCIAPREZZI_CODICE") and not rete_cfg().get("hash"):

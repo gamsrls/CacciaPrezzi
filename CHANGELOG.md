@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.1
+- Il log non si riempie più di «Connection reset by peer» quando un browser o il telefono chiude la connessione a metà.
+- Immagine NAS aggiornata alla 2.2.1.
+
 ## 2.2.0
 - **Grafica iPhone**: barra a schede in basso con pulsante «+», pannelli a scorrimento (si chiudono trascinando verso il basso),
   safe area (notch e barra Home), elenchi in stile iOS, schede al posto delle tabelle, campi da 16 px (niente zoom di Safari).

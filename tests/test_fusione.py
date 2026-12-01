@@ -208,3 +208,14 @@ def test_il_browser_di_base_non_ha_finestre(negozio):
         assert "Headless" in ua                      # nessuna interfaccia grafica: né finestra né icona nel Dock
     finally:
         m.chiudi()
+
+
+def test_connessione_chiusa_dal_browser_non_scrive_traceback(capsys):
+    """Una connessione interrotta dal client (scheda chiusa, telefono che cambia rete) non è un errore da mostrare."""
+    from cacciaprezzi import nucleo
+    srv = nucleo.Server.__new__(nucleo.Server)
+    try:
+        raise ConnectionResetError(54, "Connection reset by peer")
+    except ConnectionResetError:
+        srv.handle_error(None, ("127.0.0.1", 1))
+    assert "Traceback" not in capsys.readouterr().err
