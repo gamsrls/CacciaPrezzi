@@ -14,5 +14,5 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - run: python -m playwright install --with-deps chromium
       - name: Usa il Chromium di Playwright (non il Chrome di sistema)
-        run: sudo apt-get remove -y google-chrome-stable chromium-browser || true
+        run: sudo apt-get remove -y google-chrome-stable chromium-browser chromium || true; sudo rm -f /usr/bin/google-chrome* /usr/bin/chromium /usr/bin/chromium-browser
       - run: python -m pytest -q --maxfail=5

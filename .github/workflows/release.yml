@@ -1,5 +1,5 @@
 name: Release
-# Pubblica una release quando cambia la versione su main (o a mano da Actions).
+# Pubblica (o rifà dopo una riscrittura della cronologia) una release quando cambia la versione su main (o a mano da Actions).
 # Tag, release e zip li crea GitHub con il suo token: nessun tag da spingere a mano.
 on:
   push:
